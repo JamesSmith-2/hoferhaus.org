@@ -1,8 +1,8 @@
-# Puurehof reusable block library
+# Hofer reusable block library
 
 Copy one block at a time into an HTML page. This file is a reference library,
-not a complete page. Each block uses the existing css/Puurehof.css styles.
-Load js/Puurehof.js for search, the mobile menu, and print behavior.
+not a complete page. Each block uses the existing css/Hofer.css styles.
+Load js/Hofer.js for search, the mobile menu, the hero carousel, and print behavior.
 
 ## Placement
 - Announcement and site header: inside `<body>`, before `<main>`.
@@ -16,7 +16,7 @@ Change the visible text, images, image descriptions, and link destinations.
 These examples use paths for a page in the project root, such as index.html.
 For a page inside recipes/ or plant-care/, prefix local paths with ../.
 For example: recipes/green-salad.html becomes ../recipes/green-salad.html.
-On inner pages, change homepage links such as #garden to ../index.html#garden.
+On inner pages, point homepage sections at ../index.html#about or ../index.html#journal.
 Keep external https:// links as they are.
 
 Use the header and footer once per page. Give repeated sections unique IDs,
@@ -24,6 +24,7 @@ and update matching aria-labelledby values and links to those IDs.
 Use one `<h1>` per page; change the hero heading to `<h2>` if it is not the page title.
 The examples include sample content. Replace it when creating your own section.
 Copying a block makes an independent copy; later edits do not update other pages.
+Use index.html as the source of truth for the live navigation.
 
 ---
 
@@ -48,18 +49,16 @@ Includes logo, search, mobile menu, and all dropdowns.
 ```html
 <header class="header">
   <div class="header-main">
-    <a class="wordmark" href="index.html" aria-label="Puurehof home">
-      Puurehof
-      <small>GARDEN · TABLE · EVERYDAY</small>
+    <a class="wordmark" href="index.html" aria-label="Hofer home">
+      Hofer
+      <small>Seed to Table</small>
     </a>
     <div class="site-search">
-      <label class="search-label" for="site-search">
-        Find something to grow or make
-      </label>
       <input
         id="site-search"
+            aria-label="Search Hofer"
         type="search"
-        placeholder="Search plants, recipes &amp; guides"
+        placeholder="Search gardening guides, recipes, and more"
         aria-controls="search-results"
         autocomplete="off"
       />
@@ -83,39 +82,40 @@ Includes logo, search, mobile menu, and all dropdowns.
       <span aria-hidden="true">☰</span>
     </button>
   </div>
-  
-
+  <!-- Main navigation: three dropdowns, followed by direct links. -->
   <nav id="navigation" aria-label="Main navigation">
-    
-
+    <!-- Dropdown: Plants & growing -->
     <details class="nav-dropdown">
       <summary>
-        Plants & growing
+        Gardening Help
         <span aria-hidden="true">⌄</span>
       </summary>
       <div class="nav-submenu mega-menu">
         <div class="menu-column">
-          <p>Explore plants</p>
+          <p>Search by Plant</p>
           <a href="plant-care/tomatoes.html">Tomatoes</a>
           <a href="plant-care/basil.html">Basil & herbs</a>
         </div>
 
         <div class="menu-column">
           <p>Find your beginning</p>
-          <a href="plant-care/kitchen-garden.html">Start a kitchen garden</a>
+          <a href="plant-care/kitchen-garden.html">
+            Start a kitchen garden
+          </a>
           <a href="plant-care/basil.html">Grow in a pot</a>
-          <a href="index.html#garden">All growing guides</a>
+          <a href="plant-care/farm-landing.html">All growing guides</a>
         </div>
 
         <div class="menu-column">
           <p>From garden to table</p>
           <a href="recipes/tomato-toast.html">Put your tomatoes to work</a>
-          <a href="recipes/herb-butter.html">Make the most of fresh herbs</a>
+          <a href="recipes/herb-butter.html">
+            Make the most of fresh herbs
+          </a>
         </div>
       </div>
     </details>
-    
-
+    <!-- Dropdown: Recipes -->
     <details class="nav-dropdown">
       <summary>
         Recipes
@@ -131,7 +131,7 @@ Includes logo, search, mobile menu, and all dropdowns.
         <div class="menu-column">
           <p>Simple things to make</p>
           <a href="recipes/herb-butter.html">Lemon & garden herb butter</a>
-          <a href="index.html#table">All recipes</a>
+          <a href="recipes/table-landing.html">All recipes</a>
         </div>
 
         <div class="menu-column">
@@ -141,37 +141,37 @@ Includes logo, search, mobile menu, and all dropdowns.
         </div>
       </div>
     </details>
-    
-
+    <!-- Dropdown: Learn & plan -->
     <details class="nav-dropdown">
       <summary>
-        Learn & plan
+        Shop
         <span aria-hidden="true">⌄</span>
       </summary>
       <div class="nav-submenu mega-menu">
         <div class="menu-column">
-          <p>Growing library</p>
-          <a href="plant-care/kitchen-garden.html">Your first kitchen garden</a>
-          <a href="plant-care/tomatoes.html">Tomato growing guide</a>
-          <a href="plant-care/basil.html">Basil growing guide</a>
+          <p>Seeds</p>
+          <a href="shop/herbs.html">Herbs</a>
+          <a href="shop/vegetables.html">Vegetables</a>
+          <a href="shop/perennials.html">Perennials</a>
         </div>
 
         <div class="menu-column">
-          <p>Project journal</p>
-          <a href="current-project.html">A kitchen garden, one bed at a time</a>
-          <a href="upcoming-project.html">Plan the next season</a>
-        </div>
+          <p>Items We Love</p>
+          <a href="essentials/gardening-essentials.html">Gardening Essentials</a>
+
+          <a href="essentials/kitchen-essentials.html">Kitchen Essentials</a>
+
+          </div>
 
         <div class="menu-column">
           <p>More inspiration</p>
           <a href="index.html#watch">Watch & grow</a>
-          <a href="index.html#favorites">Alaina's favorites</a>
+          <a href="shop/shopping.html#favorites">Alaina's favorites</a>
         </div>
       </div>
     </details>
 
-    
-
+    <!-- Direct navigation links -->
     <a href="index.html#journal">Projects</a>
     <a href="index.html#about">Our story</a>
   </nav>
@@ -185,39 +185,42 @@ Includes logo, search, mobile menu, and all dropdowns.
 Place inside `<main>`.
 
 ```html
-<section class="hero" aria-labelledby="hero-title">
-  <div class="hero-copy">
-    <p class="eyebrow">ROOTED IN THE EVERYDAY</p>
-    <h1 id="hero-title">
-      A little closer
-      <br />
-      to the
-      <em>garden.</em>
-    </h1>
-    <p>
-      Something fresh on the table. Something growing by the door. A little more
-      beauty in the things we do every day.
-    </p>
-    <a class="button" href="#garden">
-      Let's grow something
-      <span>↗</span>
-    </a>
-    <div class="hero-note">
-      <span class="sun">✳</span>
-      A homegrown life, one season at a time.
+<section class="hofer-hero" aria-label="Featured on Hofer" aria-roledescription="carousel" data-hero-carousel>
+  <div id="hofer-slides" aria-live="polite" aria-atomic="false">
+    <div class="hofer-slide" role="group" aria-roledescription="slide" aria-label="1 of 3" data-hero-slide>
+      <div class="hofer-slide-copy">
+        <p class="eyebrow">IN THE GARDEN</p>
+        <h1 id="hero-title">A little closer to the garden.</h1>
+        <p>A sunny corner and a few good plants are enough to get started.</p>
+        <a class="button light" href="plant-care/kitchen-garden.html">Read the growing guide <span aria-hidden="true">↗</span></a>
+      </div>
+      <img src="img/site/garden-hero.jpg" alt="" fetchpriority="high" />
+    </div>
+    <div class="hofer-slide" role="group" aria-roledescription="slide" aria-label="2 of 3" data-hero-slide hidden>
+      <div class="hofer-slide-copy">
+        <p class="eyebrow">AT THE TABLE</p>
+        <h2>Something fresh for the table.</h2>
+        <p>Put ripe tomatoes and fresh basil to work on a simple lunch.</p>
+        <a class="button light" href="recipes/tomato-toast.html">Make tomato &amp; herb toast <span aria-hidden="true">↗</span></a>
+      </div>
+      <img src="img/recipes/tomato-toast.jpg" alt="" loading="lazy" />
+    </div>
+    <div class="hofer-slide" role="group" aria-roledescription="slide" aria-label="3 of 3" data-hero-slide hidden>
+      <div class="hofer-slide-copy">
+        <p class="eyebrow">THE PROJECT JOURNAL</p>
+        <h2>A season in the making.</h2>
+        <p>Follow the garden ideas we’re working on next.</p>
+        <a class="button light" href="upcoming-project.html">See what’s taking shape <span aria-hidden="true">↗</span></a>
+      </div>
+      <img src="img/plants/kitchen-garden.jpg" alt="" loading="lazy" />
     </div>
   </div>
-  <div class="hero-photo">
-    <img
-      src="img/site/garden-hero.jpg"
-      alt="Sunlit potted plants and a gardener tending a leafy garden"
-      fetchpriority="high"
-    />
-    <div class="photo-label">
-      THE Puurehof WAY
-      <span>Grow. Gather. Make. Share.</span>
-    </div>
-    <span class="image-number">01 / THE GARDEN</span>
+  <div class="hofer-hero-controls" data-hero-controls hidden>
+    <button type="button" aria-label="Previous slide" aria-controls="hofer-slides" data-hero-prev><span aria-hidden="true">←</span></button>
+    <button type="button" aria-label="Slide 1: in the garden" aria-controls="hofer-slides" data-hero-dot aria-current="true">1</button>
+    <button type="button" aria-label="Slide 2: at the table" aria-controls="hofer-slides" data-hero-dot>2</button>
+    <button type="button" aria-label="Slide 3: the project journal" aria-controls="hofer-slides" data-hero-dot>3</button>
+    <button type="button" aria-label="Next slide" aria-controls="hofer-slides" data-hero-next><span aria-hidden="true">→</span></button>
   </div>
 </section>
 ```
@@ -232,18 +235,18 @@ Place inside `<main>`.
 <section class="discovery section" aria-labelledby="discovery-title">
   <div class="section-heading">
     <div>
-      <p class="eyebrow">FOLLOW SOMETHING GOOD</p>
-      <h2 id="discovery-title">Grow it. Make it.</h2>
+      <!-- <p class="eyebrow">FOLLOW SOMETHING GOOD</p> -->
+      <h2 id="discovery-title">Plant it. Grow it. Cook it.</h2>
     </div>
     <p>
-      Start with a plant. Find a little know-how.
-      <br />
+      Start with a seed. Raise it well.
+      <br/>
       Bring something fresh to the table.
     </p>
   </div>
   <div class="discovery-grid">
-    <article class="discovery-card">
-      <a href="plant-care/tomatoes.html">
+    <article class="discovery-card" id="seed-discovery">
+      <a href="plant-care/farm-landing.html">
         <img
           src="img/plants/tomatoes.jpg"
           alt="Fresh ripe tomatoes"
@@ -251,19 +254,13 @@ Place inside `<main>`.
         />
       </a>
       <div>
-        <p class="eyebrow">VEGETABLES</p>
-        <h3>A place for tomatoes.</h3>
-        <p>
-          Get to know the plant, then turn your harvest into a simple lunch.
-        </p>
-        <a class="text-link" href="plant-care/tomatoes.html">Grow tomatoes ↗</a>
-        <a class="text-link" href="recipes/tomato-toast.html">
-          Make garden tomato toast ↗
-        </a>
+        <p class="eyebrow">FROM THE</p>
+        <h3>Farm</h3>
       </div>
     </article>
-    <article class="discovery-card">
-      <a href="plant-care/basil.html">
+
+    <article class="discovery-card" id="recipe-discovery">
+      <a href="recipes/table-landing.html">
         <img
           src="img/plants/basil.jpg"
           alt="Fresh green basil leaves"
@@ -271,34 +268,25 @@ Place inside `<main>`.
         />
       </a>
       <div>
-        <p class="eyebrow">HERBS & CONTAINERS</p>
-        <h3>Begin with a little basil.</h3>
-        <p>A pot by the door, a handful of leaves, a fresh idea for supper.</p>
-        <a class="text-link" href="plant-care/basil.html">Grow basil ↗</a>
-        <a class="text-link" href="recipes/herb-butter.html">
-          Make garden herb butter ↗
-        </a>
+        <p class="eyebrow">TO THE</p>
+        <h3>Table</h3>
       </div>
     </article>
-    <article class="discovery-card discovery-plan">
+
+    <article class="discovery-card" id="shop-discovery">
+      <a href="shop/shopping.html">
+        <img
+          src="img/plants/kitchen-garden.jpg"
+          alt="Raised beds in a kitchen garden"
+          loading="lazy"
+        />
+      </a>
       <div>
-        <p class="eyebrow">YOUR NEXT SMALL BEGINNING</p>
-        <h3>Room for something growing.</h3>
-        <p>
-          Explore the kitchen garden guide and follow along as a garden takes
-          shape, one bed at a time.
-        </p>
-        <a class="text-link" href="plant-care/kitchen-garden.html">
-          Plan your kitchen garden ↗
-        </a>
-        <a class="text-link" href="current-project.html">
-          Follow the project ↗
-        </a>
-        <a class="text-link" href="upcoming-project.html">
-          Look to the next season ↗
-        </a>
+        <p class="eyebrow">AND BACK INTO YOUR</p>
+        <h3>Garden</h3>
       </div>
     </article>
+
   </div>
 </section>
 ```
@@ -781,28 +769,44 @@ Copy into the header navigation; customize its label and links.
 ```html
 <details class="nav-dropdown">
   <summary>
-    Plants & growing
+    Gardening Help
     <span aria-hidden="true">⌄</span>
   </summary>
   <div class="nav-submenu mega-menu">
     <div class="menu-column">
-      <p>Explore plants</p>
+      <p>Search by Plant</p>
       <a href="plant-care/tomatoes.html">Tomatoes</a>
       <a href="plant-care/basil.html">Basil & herbs</a>
     </div>
 
     <div class="menu-column">
       <p>Find your beginning</p>
-      <a href="plant-care/kitchen-garden.html">Start a kitchen garden</a>
+      <a href="plant-care/kitchen-garden.html">
+        Start a kitchen garden
+      </a>
       <a href="plant-care/basil.html">Grow in a pot</a>
-      <a href="index.html#garden">All growing guides</a>
+      <a href="plant-care/farm-landing.html">All growing guides</a>
     </div>
 
     <div class="menu-column">
       <p>From garden to table</p>
       <a href="recipes/tomato-toast.html">Put your tomatoes to work</a>
-      <a href="recipes/herb-butter.html">Make the most of fresh herbs</a>
+      <a href="recipes/herb-butter.html">
+        Make the most of fresh herbs
+      </a>
     </div>
   </div>
 </details>
+```
+
+
+## NEW-SECTION PLACEHOLDER
+
+Put this inside the shared header and footer, in place of the page main. Adjust the title and description before publishing a finished page.
+
+```html
+<main class="section article-body">
+  <h1>Section name</h1>
+  <p>Text goes here about X, Y, and Z.</p>
+</main>
 ```

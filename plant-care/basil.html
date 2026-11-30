@@ -9,8 +9,8 @@
       content="Basil, from pot to pesto — a sample from Puurehof, Alaina's garden-to-table lifestyle concept."
     />
     <title>Basil, from pot to pesto — Puurehof</title>
-    <link rel="stylesheet" href="../css/Puurehof.css" />
-    <script src="../js/Puurehof.js" defer></script>
+    <link rel="stylesheet" href="../css/Hofer.css" />
+    <script src="../js/Hofer.js" defer></script>
   </head>
   <body>
     <!-- Announcement: the seasonal message at the top of the page. -->
@@ -22,18 +22,16 @@
     <!-- Site header: the logo, search field, menu button, and main navigation. -->
     <header class="header">
       <div class="header-main">
-        <a class="wordmark" href="../index.html" aria-label="Puurehof home">
-          Puurehof
-          <small>GARDEN · TABLE · EVERYDAY</small>
+        <a class="wordmark" href="../index.html" aria-label="Hofer home">
+          Hofer
+          <small>Seed to Table</small>
         </a>
         <div class="site-search">
-          <label class="search-label" for="site-search">
-            Find something to grow or make
-          </label>
           <input
             id="site-search"
+                aria-label="Search Hofer"
             type="search"
-            placeholder="Search plants, recipes &amp; guides"
+            placeholder="Search gardening guides, recipes, and more"
             aria-controls="search-results"
             autocomplete="off"
           />
@@ -57,37 +55,33 @@
           <span aria-hidden="true">☰</span>
         </button>
       </div>
-      <!-- Main navigation: dropdown menus for plants, recipes, and planning. -->
+      <!-- Main navigation: three dropdowns, followed by direct links. -->
       <nav id="navigation" aria-label="Main navigation">
         <!-- Dropdown: Plants & growing -->
         <details class="nav-dropdown">
           <summary>
-            Plants & growing
+            Gardening Help
             <span aria-hidden="true">⌄</span>
           </summary>
           <div class="nav-submenu mega-menu">
             <div class="menu-column">
-              <p>Explore plants</p>
+              <p>Search by Plant</p>
               <a href="../plant-care/tomatoes.html">Tomatoes</a>
-              <a href="../plant-care/basil.html" aria-current="page">
-                Basil & herbs
-              </a>
+              <a href="../plant-care/basil.html">Basil & herbs</a>
             </div>
+
             <div class="menu-column">
               <p>Find your beginning</p>
               <a href="../plant-care/kitchen-garden.html">
                 Start a kitchen garden
               </a>
-              <a href="../plant-care/basil.html" aria-current="page">
-                Grow in a pot
-              </a>
-              <a href="../index.html#garden">All growing guides</a>
+              <a href="../plant-care/basil.html">Grow in a pot</a>
+              <a href="../plant-care/farm-landing.html">All growing guides</a>
             </div>
+
             <div class="menu-column">
               <p>From garden to table</p>
-              <a href="../recipes/tomato-toast.html">
-                Put your tomatoes to work
-              </a>
+              <a href="../recipes/tomato-toast.html">Put your tomatoes to work</a>
               <a href="../recipes/herb-butter.html">
                 Make the most of fresh herbs
               </a>
@@ -103,60 +97,54 @@
           <div class="nav-submenu mega-menu">
             <div class="menu-column">
               <p>Fresh from the garden</p>
-              <a href="../recipes/tomato-toast.html">
-                Garden tomato & herb toast
-              </a>
+              <a href="../recipes/tomato-toast.html">Garden tomato & herb toast</a>
               <a href="../recipes/green-salad.html">Just-picked green salad</a>
             </div>
+
             <div class="menu-column">
               <p>Simple things to make</p>
-              <a href="../recipes/herb-butter.html">
-                Lemon & garden herb butter
-              </a>
-              <a href="../index.html#table">All recipes</a>
+              <a href="../recipes/herb-butter.html">Lemon & garden herb butter</a>
+              <a href="../recipes/table-landing.html">All recipes</a>
             </div>
+
             <div class="menu-column">
               <p>Grow your ingredients</p>
-              <a href="../plant-care/tomatoes.html">
-                Get started with tomatoes
-              </a>
-              <a href="../plant-care/basil.html" aria-current="page">
-                Care for your basil
-              </a>
+              <a href="../plant-care/tomatoes.html">Get started with tomatoes</a>
+              <a href="../plant-care/basil.html">Care for your basil</a>
             </div>
           </div>
         </details>
         <!-- Dropdown: Learn & plan -->
         <details class="nav-dropdown">
           <summary>
-            Learn & plan
+            Shop
             <span aria-hidden="true">⌄</span>
           </summary>
           <div class="nav-submenu mega-menu">
             <div class="menu-column">
-              <p>Growing library</p>
-              <a href="../plant-care/kitchen-garden.html">
-                Your first kitchen garden
-              </a>
-              <a href="../plant-care/tomatoes.html">Tomato growing guide</a>
-              <a href="../plant-care/basil.html" aria-current="page">
-                Basil growing guide
-              </a>
+              <p>Seeds</p>
+              <a href="../shop/herbs.html">Herbs</a>
+              <a href="../shop/vegetables.html">Vegetables</a>
+              <a href="../shop/perennials.html">Perennials</a>
             </div>
+
             <div class="menu-column">
-              <p>Project journal</p>
-              <a href="../current-project.html">
-                A kitchen garden, one bed at a time
-              </a>
-              <a href="../upcoming-project.html">Plan the next season</a>
-            </div>
+              <p>Items We Love</p>
+              <a href="../essentials/gardening-essentials.html">Gardening Essentials</a>
+
+              <a href="../essentials/kitchen-essentials.html">Kitchen Essentials</a>
+
+              </div>
+
             <div class="menu-column">
               <p>More inspiration</p>
               <a href="../index.html#watch">Watch & grow</a>
-              <a href="../index.html#favorites">Alaina's favorites</a>
+              <a href="../shop/shopping.html#favorites">Alaina's favorites</a>
             </div>
           </div>
         </details>
+
+        <!-- Direct navigation links -->
         <a href="../index.html#journal">Projects</a>
         <a href="../index.html#about">Our story</a>
       </nav>
