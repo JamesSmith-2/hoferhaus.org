@@ -1224,3 +1224,72 @@ body.modal-open {
 }
 @media (prefers-reduced-motion: reduce) { .discovery-card img { transition: none; } }
 @media print { .header { display: none; } }
+
+/* Homepage carousel */
+.hofer-hero {
+  max-width: 1440px;
+  margin: auto;
+  background: var(--green);
+  color: var(--paper);
+}
+.hofer-slide {
+  display: grid;
+  grid-template-columns: 44% 56%;
+  min-height: clamp(400px, 38vw, 560px);
+}
+.hofer-slide[hidden],
+.hofer-hero-controls[hidden] {
+  display: none;
+}
+.hofer-slide-copy {
+  align-self: center;
+  padding: clamp(28px, 5vw, 76px);
+}
+.hofer-slide-copy .eyebrow {
+  margin-bottom: 16px;
+  color: var(--accent);
+}
+.hofer-slide h1,
+.hofer-slide h2 {
+  font-size: clamp(42px, 5vw, 78px);
+  line-height: 1;
+  letter-spacing: normal;
+}
+.hofer-slide-copy p:not(.eyebrow) {
+  margin: 18px 0 24px;
+  max-width: 35ch;
+}
+.hofer-slide img {
+  min-width: 0;
+  min-height: 0;
+}
+.hofer-hero-controls {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 10px 12px;
+}
+.hofer-hero-controls button {
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--paper);
+  border-radius: 50%;
+  color: var(--paper);
+  background: transparent;
+}
+.hofer-hero-controls button:hover,
+.hofer-hero-controls button[aria-current] {
+  color: var(--ink);
+  background: var(--accent);
+}
+@media (max-width: 720px) {
+  .hofer-slide {
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+  .hofer-slide img {
+    aspect-ratio: 16 / 9;
+    height: auto;
+  }
+}

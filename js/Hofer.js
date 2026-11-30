@@ -83,3 +83,33 @@ if (search && results && navigation) {
     }
   });
 }
+
+const heroCarousel = document.querySelector('[data-hero-carousel]');
+if (heroCarousel) {
+  const slides = [...heroCarousel.querySelectorAll('[data-hero-slide]')];
+  const dots = [...heroCarousel.querySelectorAll('[data-hero-dot]')];
+  const controls = heroCarousel.querySelector('[data-hero-controls]');
+  const previous = heroCarousel.querySelector('[data-hero-prev]');
+  const next = heroCarousel.querySelector('[data-hero-next]');
+  if (slides.length > 1 && slides.length === dots.length && controls && previous && next) {
+    let index = 0;
+    const showSlide = (requested) => {
+      index = (requested + slides.length) % slides.length;
+      slides.forEach((slide, i) => { slide.hidden = i !== index; });
+      dots.forEach((dot, i) => {
+        if (i === index) dot.setAttribute('aria-current', 'true');
+        else dot.removeAttribute('aria-current');
+      });
+    };
+    previous.addEventListener('click', () => showSlide(index - 1));
+    next.addEventListener('click', () => showSlide(index + 1));
+    dots.forEach((dot, i) => dot.addEventListener('click', () => showSlide(i)));
+    controls.addEventListener('keydown', (event) => {
+      if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+      event.preventDefault();
+      showSlide(index + (event.key === 'ArrowLeft' ? -1 : 1));
+      dots[index].focus();
+    });
+    controls.hidden = false;
+  }
+}
