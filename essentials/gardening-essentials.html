@@ -1,24 +1,38 @@
 <!doctype html>
 <html lang="en">
+  <!-- #region Page metadata and assets -->
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A useful beginning for the space you have."
+    />
     <title>Gardening essentials | Hofer</title>
+    <link
+      rel="icon"
+      href="../img/site/tab-logo/favicon.svg"
+      type="image/svg+xml"
+    />
     <link rel="stylesheet" href="../css/Hofer.css" />
     <script src="../js/Hofer.js" defer></script>
   </head>
+  <!-- #endregion -->
   <body>
+    <!-- #region Seasonal announcement -->
     <div class="announcement">A SEASON FOR GROWING</div>
+    <!-- #endregion -->
+    <!-- #region Site header -->
     <header class="header">
       <div class="header-main">
         <a class="wordmark" href="../index.html" aria-label="Hofer home">
-          Hofer
+          <h1>Hofer</h1>
           <small>Seed to Table</small>
         </a>
         <div class="site-search">
           <input
             id="site-search"
-                aria-label="Search Hofer"
+            aria-label="Search Hofer"
             type="search"
             placeholder="Search gardening guides, recipes, and more"
             aria-controls="search-results"
@@ -31,7 +45,7 @@
             aria-live="polite"
           ></div>
         </div>
-        <a class="header-link" href="../index.html#about">
+        <a class="header-link" href="../about/our-story.html">
           Meet Alaina
           <span>↗</span>
         </a>
@@ -44,15 +58,29 @@
           <span aria-hidden="true">☰</span>
         </button>
       </div>
+
       <!-- Main navigation: three dropdowns, followed by direct links. -->
+
+      <!-- #region Main navigation -->
       <nav id="navigation" aria-label="Main navigation">
-        <!-- Dropdown: Plants & growing -->
-        <details class="nav-dropdown">
-          <summary>
-            Gardening Help
-            <span aria-hidden="true">⌄</span>
-          </summary>
-          <div class="nav-submenu mega-menu">
+        <!-- Dropdown: Gardening Help -->
+        <!-- #region Gardening Help dropdown -->
+        <div class="nav-dropdown">
+          <div class="nav-dropdown-heading">
+            <a class="nav-dropdown-link" href="../plant-care/farm-landing.html"
+              >Gardening Help</a
+            >
+            <button
+              class="nav-dropdown-toggle"
+              type="button"
+              aria-label="Toggle Gardening Help menu"
+              aria-expanded="false"
+              aria-controls="nav-gardening-submenu"
+            >
+              <span aria-hidden="true">&#8964;</span>
+            </button>
+          </div>
+          <div id="nav-gardening-submenu" class="nav-submenu mega-menu" hidden>
             <div class="menu-column">
               <p>Search by Plant</p>
               <a href="../plant-care/tomatoes.html">Tomatoes</a>
@@ -70,46 +98,78 @@
 
             <div class="menu-column">
               <p>From garden to table</p>
-              <a href="../recipes/tomato-toast.html">Put your tomatoes to work</a>
+              <a href="../recipes/tomato-toast.html"
+                >Put your tomatoes to work</a
+              >
               <a href="../recipes/herb-butter.html">
                 Make the most of fresh herbs
               </a>
             </div>
           </div>
-        </details>
+        </div>
+        <!-- #endregion -->
+
         <!-- Dropdown: Recipes -->
-        <details class="nav-dropdown">
-          <summary>
-            Recipes
-            <span aria-hidden="true">⌄</span>
-          </summary>
-          <div class="nav-submenu mega-menu">
+        <!-- #region Recipes dropdown -->
+        <div class="nav-dropdown">
+          <div class="nav-dropdown-heading">
+            <a class="nav-dropdown-link" href="../recipes/table-landing.html"
+              >Recipes</a
+            >
+            <button
+              class="nav-dropdown-toggle"
+              type="button"
+              aria-label="Toggle Recipes menu"
+              aria-expanded="false"
+              aria-controls="nav-recipes-submenu"
+            >
+              <span aria-hidden="true">&#8964;</span>
+            </button>
+          </div>
+          <div id="nav-recipes-submenu" class="nav-submenu mega-menu" hidden>
             <div class="menu-column">
               <p>Fresh from the garden</p>
-              <a href="../recipes/tomato-toast.html">Garden tomato & herb toast</a>
+              <a href="../recipes/tomato-toast.html"
+                >Garden tomato & herb toast</a
+              >
               <a href="../recipes/green-salad.html">Just-picked green salad</a>
             </div>
 
             <div class="menu-column">
               <p>Simple things to make</p>
-              <a href="../recipes/herb-butter.html">Lemon & garden herb butter</a>
+              <a href="../recipes/herb-butter.html"
+                >Lemon & garden herb butter</a
+              >
               <a href="../recipes/table-landing.html">All recipes</a>
             </div>
 
             <div class="menu-column">
               <p>Grow your ingredients</p>
-              <a href="../plant-care/tomatoes.html">Get started with tomatoes</a>
+              <a href="../plant-care/tomatoes.html"
+                >Get started with tomatoes</a
+              >
               <a href="../plant-care/basil.html">Care for your basil</a>
             </div>
           </div>
-        </details>
-        <!-- Dropdown: Learn & plan -->
-        <details class="nav-dropdown">
-          <summary>
-            Shop
-            <span aria-hidden="true">⌄</span>
-          </summary>
-          <div class="nav-submenu mega-menu">
+        </div>
+        <!-- #endregion -->
+
+        <!-- Dropdown: Shop -->
+        <!-- #region Shop dropdown -->
+        <div class="nav-dropdown">
+          <div class="nav-dropdown-heading">
+            <a class="nav-dropdown-link" href="../shop/shopping.html">Shop</a>
+            <button
+              class="nav-dropdown-toggle"
+              type="button"
+              aria-label="Toggle Shop menu"
+              aria-expanded="false"
+              aria-controls="nav-shop-submenu"
+            >
+              <span aria-hidden="true">&#8964;</span>
+            </button>
+          </div>
+          <div id="nav-shop-submenu" class="nav-submenu mega-menu" hidden>
             <div class="menu-column">
               <p>Seeds</p>
               <a href="../shop/herbs.html">Herbs</a>
@@ -119,36 +179,160 @@
 
             <div class="menu-column">
               <p>Items We Love</p>
-              <a href="../essentials/gardening-essentials.html">Gardening Essentials</a>
+              <a href="../essentials/gardening-essentials.html"
+                >Gardening Essentials</a
+              >
 
-              <a href="../essentials/kitchen-essentials.html">Kitchen Essentials</a>
-
-              </div>
+              <a href="../essentials/kitchen-essentials.html"
+                >Kitchen Essentials</a
+              >
+            </div>
 
             <div class="menu-column">
               <p>More inspiration</p>
-              <a href="../index.html#watch">Watch & grow</a>
-              <a href="../shop/shopping.html#favorites">Alaina's favorites</a>
+              <a href="../watch/watch-and-grow.html">Watch & grow</a>
+              <a href="../shop/favorites.html">Alaina's favorites</a>
             </div>
           </div>
-        </details>
+        </div>
+        <!-- #endregion -->
 
         <!-- Direct navigation links -->
-        <a href="../index.html#journal">Projects</a>
-        <a href="../index.html#about">Our story</a>
+        <a href="../projects/projects-landing.html">Projects</a>
+        <a href="../about/our-story.html">Our story</a>
       </nav>
+      <!-- #endregion -->
     </header>
-    <main class="section article-body">
-      <h1>Gardening essentials</h1>
-      <p>Text goes here about garden tools, containers, soil, and supplies.</p>
-      <ul>
-        <li><a class="text-link" href="../plant-care/farm-landing.html">Browse growing guides</a></li>
-      </ul>
+    <!-- #endregion -->
+    <!-- #region Page content -->
+    <main id="main-content" class="section">
+      <!-- #region Essentials introduction -->
+      <div class="landing-intro">
+        <h1>Gardening essentials</h1>
+        <p>A useful beginning for the space you have.</p>
+      </div>
+      <section class="article-body" aria-labelledby="essentials-start-title">
+        <h2 id="essentials-start-title">
+          Start with the garden, then gather what you need.
+        </h2>
+        <p>
+          Our growing guides cover choosing a spot, preparing a small planting,
+          and building a routine you can keep up with. Use them to plan before
+          filling a shed with supplies.
+        </p>
+        <dl>
+          <dt><strong>A place to grow</strong></dt>
+          <dd>
+            Start by observing your growing space and deciding which plants you
+            want to use in the kitchen.
+          </dd>
+          <dt><strong>Containers and soil</strong></dt>
+          <dd>
+            Our kitchen-garden guide covers containers with drainage holes and
+            potting mix made for containers.
+          </dd>
+          <dt><strong>A daily routine</strong></dt>
+          <dd>
+            Build in time to check the soil, look over the plants, and harvest
+            as they are ready.
+          </dd>
+        </dl>
+      </section>
+      <!-- #endregion -->
+      <!-- #region Guides and recipes -->
+      <section
+        class="resource-next-steps"
+        aria-labelledby="essentials-next-title"
+      >
+        <div class="editorial-heading">
+          <h2 id="essentials-next-title">Put it into practice.</h2>
+        </div>
+        <div class="grower-grid">
+          <!-- #region Resource card: garden -->
+          <article>
+            <a
+              class="grower-card"
+              href="../plant-care/kitchen-garden.html"
+              aria-labelledby="resource-garden-title"
+            >
+              <div class="grower-image">
+                <img
+                  src="../img/library/seed-starting-tools.jpg"
+                  alt="Seed-starting supplies and gardening tools"
+                  loading="lazy"
+                />
+              </div>
+              <p class="eyebrow">START HERE</p>
+              <h3 id="resource-garden-title">Your first kitchen garden</h3>
+              <p>
+                Plan a small growing space around what you want to bring to the
+                table.
+              </p>
+              <span class="grower-link">Read the guide</span></a
+            >
+          </article>
+          <!-- #endregion -->
+          <!-- #region Resource card: herbs -->
+          <article>
+            <a
+              class="grower-card"
+              href="../shop/herbs.html"
+              aria-labelledby="resource-herbs-title"
+            >
+              <div class="grower-image">
+                <img
+                  src="../img/plants/basil.jpg"
+                  alt="Fresh green basil leaves"
+                  loading="lazy"
+                />
+              </div>
+              <p class="eyebrow">GROW CLOSE TO HOME</p>
+              <h3 id="resource-herbs-title">Herbs for the kitchen</h3>
+              <p>
+                Explore herb-growing resources and a simple recipe for your
+                harvest.
+              </p>
+              <span class="grower-link">Explore herbs</span></a
+            >
+          </article>
+          <!-- #endregion -->
+          <!-- #region Resource card: tomatoes -->
+          <article>
+            <a
+              class="grower-card"
+              href="../plant-care/tomatoes.html"
+              aria-labelledby="resource-tomatoes-title"
+            >
+              <div class="grower-image">
+                <img
+                  src="../img/plants/tomatoes.jpg"
+                  alt="Freshly picked tomatoes"
+                  loading="lazy"
+                />
+              </div>
+              <p class="eyebrow">GROW SOMETHING YOU LOVE</p>
+              <h3 id="resource-tomatoes-title">A good start for tomatoes</h3>
+              <p>
+                Learn about the light, watering, and support your plants need.
+              </p>
+              <span class="grower-link">Read the tomato guide</span></a
+            >
+          </article>
+          <!-- #endregion -->
+        </div>
+      </section>
+      <!-- #endregion -->
+      <a class="text-link" href="../shop/shopping.html"
+        >Back to the shop <span aria-hidden="true">&#8599;</span></a
+      >
     </main>
+    <!-- #endregion -->
+    <!-- #region Site footer -->
     <footer>
-      <a class="footer-logo" href="../index.html">Hofer</a>
+      <a class="footer-logo" href="../index.html">Puurehof</a>
       <p>A homegrown life, one season at a time.</p>
-      <p><small>&copy; 2026 James Smith</small></p>
+      <p class="footer-copyright"><small>&copy; 2026 Puurehof LLC</small></p>
     </footer>
+    <!-- #endregion -->
   </body>
 </html>

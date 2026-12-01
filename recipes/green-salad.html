@@ -1,35 +1,40 @@
 <!doctype html>
 <html lang="en">
+  <!-- #region Page metadata and assets -->
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#344b38" />
     <meta
       name="description"
-      content="The just-picked green salad — a sample from Puurehof, Alaina's garden-to-table lifestyle concept."
+      content="A sample green salad recipe with cucumber, radishes, herbs, and lemon dressing. Takes about 20 minutes and serves four."
     />
     <title>The just-picked green salad — Puurehof</title>
+    <link
+      rel="icon"
+      href="../img/site/tab-logo/favicon.svg"
+      type="image/svg+xml"
+    />
     <link rel="stylesheet" href="../css/Hofer.css" />
     <script src="../js/Hofer.js" defer></script>
   </head>
+  <!-- #endregion -->
   <body>
-    <!-- Announcement: the seasonal message at the top of the page. -->
-    <div class="announcement">
-      A SEASON FOR GROWING
-      <span>—</span>
-      Good things begin at home.
-    </div>
-    <!-- Site header: the logo, search field, menu button, and main navigation. -->
+    <!-- #region Seasonal announcement -->
+    <div class="announcement">A SEASON FOR GROWING</div>
+    <!-- #endregion -->
+
+    <!-- #region Site header -->
     <header class="header">
       <div class="header-main">
         <a class="wordmark" href="../index.html" aria-label="Hofer home">
-          Hofer
+          <h1>Hofer</h1>
           <small>Seed to Table</small>
         </a>
         <div class="site-search">
           <input
             id="site-search"
-                aria-label="Search Hofer"
+            aria-label="Search Hofer"
             type="search"
             placeholder="Search gardening guides, recipes, and more"
             aria-controls="search-results"
@@ -42,7 +47,7 @@
             aria-live="polite"
           ></div>
         </div>
-        <a class="header-link" href="../index.html#about">
+        <a class="header-link" href="../about/our-story.html">
           Meet Alaina
           <span>↗</span>
         </a>
@@ -55,15 +60,29 @@
           <span aria-hidden="true">☰</span>
         </button>
       </div>
+
       <!-- Main navigation: three dropdowns, followed by direct links. -->
+
+      <!-- #region Main navigation -->
       <nav id="navigation" aria-label="Main navigation">
-        <!-- Dropdown: Plants & growing -->
-        <details class="nav-dropdown">
-          <summary>
-            Gardening Help
-            <span aria-hidden="true">⌄</span>
-          </summary>
-          <div class="nav-submenu mega-menu">
+        <!-- Dropdown: Gardening Help -->
+        <!-- #region Gardening Help dropdown -->
+        <div class="nav-dropdown">
+          <div class="nav-dropdown-heading">
+            <a class="nav-dropdown-link" href="../plant-care/farm-landing.html"
+              >Gardening Help</a
+            >
+            <button
+              class="nav-dropdown-toggle"
+              type="button"
+              aria-label="Toggle Gardening Help menu"
+              aria-expanded="false"
+              aria-controls="nav-gardening-submenu"
+            >
+              <span aria-hidden="true">&#8964;</span>
+            </button>
+          </div>
+          <div id="nav-gardening-submenu" class="nav-submenu mega-menu" hidden>
             <div class="menu-column">
               <p>Search by Plant</p>
               <a href="../plant-care/tomatoes.html">Tomatoes</a>
@@ -81,46 +100,78 @@
 
             <div class="menu-column">
               <p>From garden to table</p>
-              <a href="../recipes/tomato-toast.html">Put your tomatoes to work</a>
+              <a href="../recipes/tomato-toast.html"
+                >Put your tomatoes to work</a
+              >
               <a href="../recipes/herb-butter.html">
                 Make the most of fresh herbs
               </a>
             </div>
           </div>
-        </details>
+        </div>
+        <!-- #endregion -->
+
         <!-- Dropdown: Recipes -->
-        <details class="nav-dropdown">
-          <summary>
-            Recipes
-            <span aria-hidden="true">⌄</span>
-          </summary>
-          <div class="nav-submenu mega-menu">
+        <!-- #region Recipes dropdown -->
+        <div class="nav-dropdown">
+          <div class="nav-dropdown-heading">
+            <a class="nav-dropdown-link" href="../recipes/table-landing.html"
+              >Recipes</a
+            >
+            <button
+              class="nav-dropdown-toggle"
+              type="button"
+              aria-label="Toggle Recipes menu"
+              aria-expanded="false"
+              aria-controls="nav-recipes-submenu"
+            >
+              <span aria-hidden="true">&#8964;</span>
+            </button>
+          </div>
+          <div id="nav-recipes-submenu" class="nav-submenu mega-menu" hidden>
             <div class="menu-column">
               <p>Fresh from the garden</p>
-              <a href="../recipes/tomato-toast.html">Garden tomato & herb toast</a>
+              <a href="../recipes/tomato-toast.html"
+                >Garden tomato & herb toast</a
+              >
               <a href="../recipes/green-salad.html">Just-picked green salad</a>
             </div>
 
             <div class="menu-column">
               <p>Simple things to make</p>
-              <a href="../recipes/herb-butter.html">Lemon & garden herb butter</a>
+              <a href="../recipes/herb-butter.html"
+                >Lemon & garden herb butter</a
+              >
               <a href="../recipes/table-landing.html">All recipes</a>
             </div>
 
             <div class="menu-column">
               <p>Grow your ingredients</p>
-              <a href="../plant-care/tomatoes.html">Get started with tomatoes</a>
+              <a href="../plant-care/tomatoes.html"
+                >Get started with tomatoes</a
+              >
               <a href="../plant-care/basil.html">Care for your basil</a>
             </div>
           </div>
-        </details>
-        <!-- Dropdown: Learn & plan -->
-        <details class="nav-dropdown">
-          <summary>
-            Shop
-            <span aria-hidden="true">⌄</span>
-          </summary>
-          <div class="nav-submenu mega-menu">
+        </div>
+        <!-- #endregion -->
+
+        <!-- Dropdown: Shop -->
+        <!-- #region Shop dropdown -->
+        <div class="nav-dropdown">
+          <div class="nav-dropdown-heading">
+            <a class="nav-dropdown-link" href="../shop/shopping.html">Shop</a>
+            <button
+              class="nav-dropdown-toggle"
+              type="button"
+              aria-label="Toggle Shop menu"
+              aria-expanded="false"
+              aria-controls="nav-shop-submenu"
+            >
+              <span aria-hidden="true">&#8964;</span>
+            </button>
+          </div>
+          <div id="nav-shop-submenu" class="nav-submenu mega-menu" hidden>
             <div class="menu-column">
               <p>Seeds</p>
               <a href="../shop/herbs.html">Herbs</a>
@@ -130,47 +181,57 @@
 
             <div class="menu-column">
               <p>Items We Love</p>
-              <a href="../essentials/gardening-essentials.html">Gardening Essentials</a>
+              <a href="../essentials/gardening-essentials.html"
+                >Gardening Essentials</a
+              >
 
-              <a href="../essentials/kitchen-essentials.html">Kitchen Essentials</a>
-
-              </div>
+              <a href="../essentials/kitchen-essentials.html"
+                >Kitchen Essentials</a
+              >
+            </div>
 
             <div class="menu-column">
               <p>More inspiration</p>
-              <a href="../index.html#watch">Watch & grow</a>
-              <a href="../shop/shopping.html#favorites">Alaina's favorites</a>
+              <a href="../watch/watch-and-grow.html">Watch & grow</a>
+              <a href="../shop/favorites.html">Alaina's favorites</a>
             </div>
           </div>
-        </details>
+        </div>
+        <!-- #endregion -->
 
         <!-- Direct navigation links -->
-        <a href="../index.html#journal">Projects</a>
-        <a href="../index.html#about">Our story</a>
+        <a href="../projects/projects-landing.html">Projects</a>
+        <a href="../about/our-story.html">Our story</a>
       </nav>
+      <!-- #endregion -->
     </header>
+    <!-- #endregion -->
     <!-- Main content: the article and links to related stories. -->
+    <!-- #region Page content -->
     <main id="main-content" class="article-page">
       <!-- Breadcrumbs: links back to the homepage and this article category. -->
       <nav class="breadcrumbs" aria-label="Breadcrumb">
         <a href="../index.html">Home</a>
         <span>/</span>
-        <a href="../index.html#table">At the table</a>
+        <a href="../recipes/table-landing.html">At the table</a>
       </nav>
       <!-- Article: the full recipe, growing guide, or project story. -->
-      <article>
+      <!-- #region Green salad recipe -->
+      <article aria-labelledby="green-salad-title">
         <!-- Article heading: the title, category, and byline. -->
+        <!-- #region Article heading -->
         <header class="article-heading">
           <p class="eyebrow">SAMPLE RECIPE · 20 MINUTES · SERVES 4</p>
-          <h1>The just-picked green salad</h1>
+          <h1 id="green-salad-title">The just-picked green salad</h1>
           <p class="article-byline">Puurehof · Concept preview</p>
         </header>
+        <!-- #endregion -->
         <!-- Article body: the main text, instructions, and lists. -->
         <div class="article-body">
           <p>
             A flexible bowl for whatever is fresh, crisp, and ready to gather.
           </p>
-          <!-- Article topic: Gather. -->
+          <!-- #region Ingredients: edit quantities and ingredients here -->
           <h2>Gather</h2>
           <ul>
             <li>6 cups washed and dried mixed salad greens</li>
@@ -182,7 +243,8 @@
             <li>1 teaspoon Dijon mustard</li>
             <li>Salt and pepper, to taste</li>
           </ul>
-          <!-- Article topic: Make it. -->
+          <!-- #endregion -->
+          <!-- #region Method: edit the ordered preparation steps here -->
           <h2>Make it</h2>
           <ol>
             <li>
@@ -197,16 +259,19 @@
               as needed and serve right away.
             </li>
           </ol>
+          <!-- #endregion -->
+          <!-- #region Recipe preview note -->
           <p>
             <small>
               Illustrative recipe; photography is for mood and may differ from
               the finished dish.
             </small>
           </p>
+          <!-- #endregion -->
         </div>
         <!-- Article actions: return to the category or print this page. -->
         <div class="article-actions">
-          <a class="text-link" href="../index.html#table">
+          <a class="text-link" href="../recipes/table-landing.html">
             Back to at the table
             <span aria-hidden="true">&#8599;</span>
           </a>
@@ -215,7 +280,9 @@
           </button>
         </div>
       </article>
+      <!-- #endregion -->
       <!-- Keep exploring: links to related growing guides and stories. -->
+      <!-- #region Keep exploring -->
       <aside class="related-stories" aria-label="More from Puurehof">
         <p class="eyebrow">KEEP EXPLORING</p>
         <h2>A little more inspiration.</h2>
@@ -234,13 +301,16 @@
           </a>
         </div>
       </aside>
+      <!-- #endregion -->
     </main>
-    <!-- Site footer: the Puurehof name, tagline, and concept-preview notice. -->
+    <!-- #endregion -->
+
+    <!-- #region Site footer -->
     <footer>
       <a class="footer-logo" href="../index.html">Puurehof</a>
       <p>A homegrown life, one season at a time.</p>
-      <p><small>&copy; 2026 James Smith</small></p>
-      <span>CONCEPT PREVIEW · SAMPLE CONTENT & PHOTOGRAPHY</span>
+      <p class="footer-copyright"><small>&copy; 2026 Puurehof LLC</small></p>
     </footer>
+    <!-- #endregion -->
   </body>
 </html>

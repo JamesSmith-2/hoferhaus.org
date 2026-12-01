@@ -9,25 +9,32 @@
       content="Hofer: a garden-to-table lifestyle concept for Alaina. Seasonal recipes, growing guides, and everyday inspiration."
     />
     <title>Hofer — A little closer to the garden</title>
+    <link
+      rel="icon"
+      href="img/site/tab-logo/favicon.svg"
+      type="image/svg+xml"
+    />
     <link rel="stylesheet" href="css/Hofer.css" />
     <script src="js/Hofer.js" defer></script>
   </head>
+
   <body>
-    <!-- Announcement: the short seasonal message at the top of the page. -->
-    <div class="announcement">
-      A SEASON FOR GROWING
-    </div>
+    <!-- #region Seasonal announcement -->
+    <div class="announcement">A SEASON FOR GROWING</div>
+    <!-- #endregion -->
+
     <!-- Site header: the logo, search field, mobile menu button, and navigation. -->
+    <!--#region Site Header-->
     <header class="header">
       <div class="header-main">
         <a class="wordmark" href="index.html" aria-label="Hofer home">
-          Hofer
+          <h1>Hofer</h1>
           <small>Seed to Table</small>
         </a>
         <div class="site-search">
           <input
             id="site-search"
-                aria-label="Search Hofer"
+            aria-label="Search Hofer"
             type="search"
             placeholder="Search gardening guides, recipes, and more"
             aria-controls="search-results"
@@ -40,7 +47,7 @@
             aria-live="polite"
           ></div>
         </div>
-        <a class="header-link" href="index.html#about">
+        <a class="header-link" href="about/our-story.html">
           Meet Alaina
           <span>↗</span>
         </a>
@@ -53,15 +60,27 @@
           <span aria-hidden="true">☰</span>
         </button>
       </div>
+
       <!-- Main navigation: three dropdowns, followed by direct links. -->
+
       <nav id="navigation" aria-label="Main navigation">
-        <!-- Dropdown: Plants & growing -->
-        <details class="nav-dropdown">
-          <summary>
-            Gardening Help
-            <span aria-hidden="true">⌄</span>
-          </summary>
-          <div class="nav-submenu mega-menu">
+        <!-- Dropdown: Gardening Help -->
+        <div class="nav-dropdown">
+          <div class="nav-dropdown-heading">
+            <a class="nav-dropdown-link" href="plant-care/farm-landing.html"
+              >Gardening Help</a
+            >
+            <button
+              class="nav-dropdown-toggle"
+              type="button"
+              aria-label="Toggle Gardening Help menu"
+              aria-expanded="false"
+              aria-controls="nav-gardening-submenu"
+            >
+              <span aria-hidden="true">&#8964;</span>
+            </button>
+          </div>
+          <div id="nav-gardening-submenu" class="nav-submenu mega-menu" hidden>
             <div class="menu-column">
               <p>Search by Plant</p>
               <a href="plant-care/tomatoes.html">Tomatoes</a>
@@ -85,14 +104,25 @@
               </a>
             </div>
           </div>
-        </details>
+        </div>
+
         <!-- Dropdown: Recipes -->
-        <details class="nav-dropdown">
-          <summary>
-            Recipes
-            <span aria-hidden="true">⌄</span>
-          </summary>
-          <div class="nav-submenu mega-menu">
+        <div class="nav-dropdown">
+          <div class="nav-dropdown-heading">
+            <a class="nav-dropdown-link" href="recipes/table-landing.html"
+              >Recipes</a
+            >
+            <button
+              class="nav-dropdown-toggle"
+              type="button"
+              aria-label="Toggle Recipes menu"
+              aria-expanded="false"
+              aria-controls="nav-recipes-submenu"
+            >
+              <span aria-hidden="true">&#8964;</span>
+            </button>
+          </div>
+          <div id="nav-recipes-submenu" class="nav-submenu mega-menu" hidden>
             <div class="menu-column">
               <p>Fresh from the garden</p>
               <a href="recipes/tomato-toast.html">Garden tomato & herb toast</a>
@@ -111,14 +141,23 @@
               <a href="plant-care/basil.html">Care for your basil</a>
             </div>
           </div>
-        </details>
-        <!-- Dropdown: Learn & plan -->
-        <details class="nav-dropdown">
-          <summary>
-            Shop
-            <span aria-hidden="true">⌄</span>
-          </summary>
-          <div class="nav-submenu mega-menu">
+        </div>
+
+        <!-- Dropdown: Shop -->
+        <div class="nav-dropdown">
+          <div class="nav-dropdown-heading">
+            <a class="nav-dropdown-link" href="shop/shopping.html">Shop</a>
+            <button
+              class="nav-dropdown-toggle"
+              type="button"
+              aria-label="Toggle Shop menu"
+              aria-expanded="false"
+              aria-controls="nav-shop-submenu"
+            >
+              <span aria-hidden="true">&#8964;</span>
+            </button>
+          </div>
+          <div id="nav-shop-submenu" class="nav-submenu mega-menu" hidden>
             <div class="menu-column">
               <p>Seeds</p>
               <a href="shop/herbs.html">Herbs</a>
@@ -128,354 +167,347 @@
 
             <div class="menu-column">
               <p>Items We Love</p>
-              <a href="essentials/gardening-essentials.html">Gardening Essentials</a>
+              <a href="essentials/gardening-essentials.html"
+                >Gardening Essentials</a
+              >
 
-              <a href="essentials/kitchen-essentials.html">Kitchen Essentials</a>
-
-              </div>
+              <a href="essentials/kitchen-essentials.html"
+                >Kitchen Essentials</a
+              >
+            </div>
 
             <div class="menu-column">
               <p>More inspiration</p>
-              <a href="index.html#watch">Watch & grow</a>
-              <a href="shop/shopping.html#favorites">Alaina's favorites</a>
+              <a href="watch/watch-and-grow.html">Watch & grow</a>
+              <a href="shop/favorites.html">Alaina's favorites</a>
             </div>
           </div>
-        </details>
+        </div>
 
         <!-- Direct navigation links -->
-        <a href="index.html#journal">Projects</a>
-        <a href="index.html#about">Our story</a>
+        <a href="projects/projects-landing.html">Projects</a>
+        <a href="about/our-story.html">Our story</a>
       </nav>
     </header>
-    <!-- Main content: the homepage sections begin here. -->
-    <main>
-      <!-- Hofer homepage hero carousel. -->
-      <section class="hofer-hero" aria-label="Featured on Hofer" aria-roledescription="carousel" data-hero-carousel>
+    <!--#endregion -->
+
+    <main id="main-content">
+      <!-- Main content: the homepage sections begin here. -->
+      <!-- #region Hero carousel -->
+      <section
+        class="hofer-hero"
+        aria-label="Featured on Hofer"
+        aria-roledescription="carousel"
+        data-hero-carousel
+      >
         <div id="hofer-slides" aria-live="polite" aria-atomic="false">
-          <div class="hofer-slide" role="group" aria-roledescription="slide" aria-label="1 of 3" data-hero-slide>
+          <!-- #region Hero slide 1 -->
+          <div
+            class="hofer-slide"
+            role="group"
+            aria-roledescription="slide"
+            aria-label="1 of 3"
+            data-hero-slide
+          >
             <div class="hofer-slide-copy">
               <p class="eyebrow">IN THE GARDEN</p>
               <h1 id="hero-title">A little closer to the garden.</h1>
-              <p>A sunny corner and a few good plants are enough to get started.</p>
-              <a class="button light" href="plant-care/kitchen-garden.html">Read the growing guide <span aria-hidden="true">↗</span></a>
+              <p>
+                A sunny corner and a few good plants are enough to get started.
+              </p>
+              <a class="button light" href="plant-care/kitchen-garden.html"
+                >Read the growing guide <span aria-hidden="true">↗</span></a
+              >
             </div>
-            <img src="img/site/garden-hero.jpg" alt="" fetchpriority="high" />
+            <div class="hofer-slide-media">
+              <img src="img/site/garden-hero.jpg" alt="" fetchpriority="high" />
+            </div>
           </div>
-          <div class="hofer-slide" role="group" aria-roledescription="slide" aria-label="2 of 3" data-hero-slide hidden>
+          <!-- #endregion -->
+          <!-- #region Hero slide 2 -->
+          <div
+            class="hofer-slide"
+            role="group"
+            aria-roledescription="slide"
+            aria-label="2 of 3"
+            data-hero-slide
+            hidden
+          >
             <div class="hofer-slide-copy">
               <p class="eyebrow">AT THE TABLE</p>
               <h2>Something fresh for the table.</h2>
-              <p>Put ripe tomatoes and fresh basil to work on a simple lunch.</p>
-              <a class="button light" href="recipes/tomato-toast.html">Make tomato &amp; herb toast <span aria-hidden="true">↗</span></a>
+              <p>
+                Put ripe tomatoes and fresh basil to work on a simple lunch.
+              </p>
+              <a class="button light" href="recipes/tomato-toast.html"
+                >Make tomato &amp; herb toast
+                <span aria-hidden="true">↗</span></a
+              >
             </div>
-            <img src="img/recipes/tomato-toast.jpg" alt="" loading="lazy" />
+            <div class="hofer-slide-media">
+              <img src="img/recipes/tomato-toast.jpg" alt="" loading="eager" />
+            </div>
           </div>
-          <div class="hofer-slide" role="group" aria-roledescription="slide" aria-label="3 of 3" data-hero-slide hidden>
+          <!-- #endregion -->
+          <!-- #region Hero slide 3 -->
+          <div
+            class="hofer-slide"
+            role="group"
+            aria-roledescription="slide"
+            aria-label="3 of 3"
+            data-hero-slide
+            hidden
+          >
             <div class="hofer-slide-copy">
               <p class="eyebrow">THE PROJECT JOURNAL</p>
               <h2>A season in the making.</h2>
               <p>Follow the garden ideas we’re working on next.</p>
-              <a class="button light" href="upcoming-project.html">See what’s taking shape <span aria-hidden="true">↗</span></a>
+              <a class="button light" href="projects/upcoming-project.html"
+                >See what’s taking shape <span aria-hidden="true">↗</span></a
+              >
             </div>
-            <img src="img/plants/kitchen-garden.jpg" alt="" loading="lazy" />
+            <div class="hofer-slide-media">
+              <img
+                src="img/library/seedlings-in-pots.jpg"
+                alt="Young plants growing in individual pots"
+                loading="eager"
+              />
+            </div>
           </div>
+          <!-- #endregion -->
         </div>
+        <!-- #region Carousel controls -->
         <div class="hofer-hero-controls" data-hero-controls hidden>
-          <button type="button" aria-label="Previous slide" aria-controls="hofer-slides" data-hero-prev><span aria-hidden="true">←</span></button>
-          <button type="button" aria-label="Slide 1: in the garden" aria-controls="hofer-slides" data-hero-dot aria-current="true">1</button>
-          <button type="button" aria-label="Slide 2: at the table" aria-controls="hofer-slides" data-hero-dot>2</button>
-          <button type="button" aria-label="Slide 3: the project journal" aria-controls="hofer-slides" data-hero-dot>3</button>
-          <button type="button" aria-label="Next slide" aria-controls="hofer-slides" data-hero-next><span aria-hidden="true">→</span></button>
+          <button
+            type="button"
+            aria-label="Previous slide"
+            aria-controls="hofer-slides"
+            data-hero-prev
+          >
+            <span aria-hidden="true">←</span>
+          </button>
+          <button
+            type="button"
+            aria-label="Slide 1: in the garden"
+            aria-controls="hofer-slides"
+            data-hero-dot
+            aria-current="true"
+          >
+            1
+          </button>
+          <button
+            type="button"
+            aria-label="Slide 2: at the table"
+            aria-controls="hofer-slides"
+            data-hero-dot
+          >
+            2
+          </button>
+          <button
+            type="button"
+            aria-label="Slide 3: the project journal"
+            aria-controls="hofer-slides"
+            data-hero-dot
+          >
+            3
+          </button>
+          <button
+            type="button"
+            aria-label="Next slide"
+            aria-controls="hofer-slides"
+            data-hero-next
+          >
+            <span aria-hidden="true">→</span>
+          </button>
+          <button
+            type="button"
+            class="hofer-hero-rotation"
+            aria-controls="hofer-slides"
+            data-hero-rotation
+          >
+            Pause
+          </button>
         </div>
+        <!-- #endregion -->
       </section>
-      <!-- Seasonal introduction: a short message and a link to meet Alaina. -->
-      <!-- <div class="season-strip">
+      <!-- #endregion -->
+
+      <!-- #region Seasonal introduction -->
+      <div class="season-strip">
         <span>
           A slower pace.
           <br />
           <em>A fuller life.</em>
         </span>
         <p>
-          From the first seed to the last bite, find a little inspiration for
-          making the most of home.
+          From the dirt under your fingernails to the table you eat at, a
+          homegrown life is within reach.
         </p>
-        <a href="#about">
+        <a href="about/our-story.html">
           Meet Alaina
-          <span>↗</span>
+          <span aria-hidden="true">↗</span>
         </a>
-      </div> -->
-      <!-- Discover: cards connecting plants with recipes and garden projects. -->
-      <section class="discovery section" aria-labelledby="discovery-title">
-        <div class="section-heading">
-          <div>
-            <!-- <p class="eyebrow">FOLLOW SOMETHING GOOD</p> -->
-            <h2 id="discovery-title">Plant it. Grow it. Cook it.</h2>
-          </div>
+      </div>
+      <!-- #endregion -->
+
+      <!-- #region Browse category tiles -->
+      <section
+        id="discovery"
+        class="discovery section"
+        aria-labelledby="discovery-title"
+      >
+        <div id="discovery-heading" class="browse-heading">
+          <p class="eyebrow">A HOMEGROWN LIFE</p>
+          <h2 id="discovery-title">Plant it. Grow it. Cook it.</h2>
           <p>
-            Start with a seed. Raise it well.
-            <br/>
-            Bring something fresh to the table.
+            Find practical guides, fresh recipes, and a little help getting
+            started.
           </p>
         </div>
-        <div class="discovery-grid">
-          <article class="discovery-card" id="seed-discovery">
-            <a href="plant-care/farm-landing.html">
+        <div id="discovery-cards" class="category-grid">
+          <a
+            id="farm-discovery"
+            class="category-tile"
+            href="plant-care/farm-landing.html"
+          >
+            <div class="category-image">
               <img
-                src="img/plants/tomatoes.jpg"
-                alt="Fresh ripe tomatoes"
+                src="img/library/farmers-market-vegetables.jpg"
+                alt="Farmers market baskets filled with broccoli, carrots, beans, and other fresh vegetables"
                 loading="lazy"
               />
-            </a>
-            <div>
+            </div>
+            <div class="category-copy">
               <p class="eyebrow">FROM THE</p>
               <h3>Farm</h3>
             </div>
-          </article>
-
-          <article class="discovery-card" id="recipe-discovery">
-            <a href="recipes/table-landing.html">
+          </a>
+          <a
+            id="table-discovery"
+            class="category-tile"
+            href="recipes/table-landing.html"
+          >
+            <div class="category-image">
               <img
-                src="img/plants/basil.jpg"
-                alt="Fresh green basil leaves"
+                src="img/library/fresh-herbs-on-cutting-board.jpg"
+                alt="Fresh herbs, a knife, garlic, and shallots on a wooden cutting board"
                 loading="lazy"
               />
-            </a>
-            <div>
+            </div>
+            <div class="category-copy">
               <p class="eyebrow">TO THE</p>
               <h3>Table</h3>
             </div>
-          </article>
-
-          <article class="discovery-card" id="shop-discovery">
-            <a href="shop/shopping.html">
+          </a>
+          <a
+            id="garden-discovery"
+            class="category-tile"
+            href="plant-care/kitchen-garden.html"
+          >
+            <div class="category-image">
               <img
-                src="img/plants/kitchen-garden.jpg"
-                alt="Raised beds in a kitchen garden"
+                src="img/library/sunlit-seedling.jpg"
+                alt="A young seedling growing in a sunlit pot"
                 loading="lazy"
               />
-            </a>
-            <div>
+            </div>
+            <div class="category-copy">
               <p class="eyebrow">AND BACK INTO YOUR</p>
               <h3>Garden</h3>
             </div>
-          </article>
-
+          </a>
         </div>
       </section>
-      <!-- Growing guides: featured plants and links to their care instructions.
-      <section class="section" id="garden">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">A LITTLE DIRT DOES WONDERS</p>
-            <h2>Good things take growing.</h2>
-          </div>
-          <span class="section-note">YOUR NEXT SMALL BEGINNING</span>
+      <!-- #endregion -->
+
+      <!-- #region Featured guides and recipe -->
+      <section class="seasonal-browse section" aria-labelledby="seasonal-title">
+        <div class="editorial-heading">
+          <h2 id="seasonal-title">Good things start here.</h2>
+          <span class="editorial-rule" aria-hidden="true"></span>
+          <a href="plant-care/farm-landing.html">All growing guides</a>
         </div>
-        <div class="garden-grid">
-          <article class="feature-card">
-            <div class="image-wrap">
-              <img
-                src="img/plants/kitchen-garden.jpg"
-                alt="Raised vegetable beds filled with lush garden plants"
-                loading="lazy"
-              />
-              <span class="tag">START HERE</span>
-            </div>
-            <div class="card-meta">
-              THE GARDEN GUIDE
-              <span>8 MIN READ</span>
-            </div>
-            <h3>Your first kitchen garden</h3>
-            <p>
-              A sunny corner, a few good plants, and a plan you can actually
-              stick to.
-            </p>
-            <a class="text-link" href="plant-care/kitchen-garden.html">
-              Dig into the guide
-              <span>↗</span>
+        <!--
+          FEATURED CARDS: each article below is one complete clickable card.
+          To swap a feature, update its single href, image src and alt text,
+          eyebrow, h3 title, description, and the final link-style span.
+          Keep each title ID unique and matched to its aria-labelledby.
+          Copy or move an entire Featured card region to add or reorder cards.
+          To hide this optional section, add hidden to the opening section tag.
+        -->
+        <div class="grower-grid">
+          <!-- #region Featured card 1 -->
+          <article>
+            <a
+              class="grower-card"
+              href="plant-care/kitchen-garden.html"
+              aria-labelledby="featured-card-1-title"
+            >
+              <div class="grower-image">
+                <img
+                  src="img/library/young-seedling-trays.jpg"
+                  alt="Fresh green seedlings growing in trays"
+                  loading="lazy"
+                />
+              </div>
+              <p class="eyebrow">YOUR FIRST GROWING SEASON</p>
+              <h3 id="featured-card-1-title">A kitchen garden of your own</h3>
+              <p>A sunny corner, a few good plants, and a place to begin.</p>
+              <span class="grower-link">Start your garden</span>
             </a>
           </article>
-          <div class="small-guides">
-            <article class="guide-row">
-              <span class="guide-number">01</span>
-              <div>
-                <p class="eyebrow">HERB NOTES</p>
-                <h3>Basil, from pot to pesto</h3>
-                <p>Keep your favorite summer herb happy.</p>
-                <a class="text-link" href="plant-care/basil.html">
-                  Get growing
-                  <span>↗</span>
-                </a>
+          <!-- #endregion -->
+          <!-- #region Featured card 2 -->
+          <article>
+            <a
+              class="grower-card"
+              href="plant-care/tomatoes.html"
+              aria-labelledby="featured-card-2-title"
+            >
+              <div class="grower-image">
+                <img
+                  src="img/plants/tomatoes.jpg"
+                  alt="Freshly picked tomatoes"
+                  loading="lazy"
+                />
               </div>
-              <span class="plant-icon" aria-hidden="true">♧</span>
-            </article>
-            <article class="guide-row">
-              <span class="guide-number">02</span>
-              <div>
-                <p class="eyebrow">GARDEN NOTES</p>
-                <h3>A good start for tomatoes</h3>
-                <p>Sunshine, steady watering, a little support.</p>
-                <a class="text-link" href="plant-care/tomatoes.html">
-                  Get growing
-                  <span>↗</span>
-                </a>
-              </div>
-              <span class="plant-icon" aria-hidden="true">☼</span>
-            </article>
-            <div class="garden-tip">
-              <span>ALAINA'S LITTLE REMINDER</span>
+              <p class="eyebrow">GROW SOMETHING YOU LOVE</p>
+              <h3 id="featured-card-2-title">Make room for tomatoes</h3>
               <p>
-                “You don't need a perfect garden.
-                <br />
-                Just a place to begin.”
+                Sunshine, steady watering, and a little support go a long way.
               </p>
-              <small>Sample brand copy</small>
-            </div>
-          </div>
-        </div>
-      </section> -->
-
-
-      <!-- Recipes: garden-to-table dishes with links to the full recipes. -->
-      <!-- <section class="table-section" id="table">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">FRESH FROM THE GARDEN</p>
-            <h2>Something lovely for the table.</h2>
-          </div>
-          <p>
-            Simple ingredients. Seasonal pleasures.
-            <br />
-            Recipes worth making again.
-          </p>
-        </div>
-        <div class="recipe-grid">
-          <article class="recipe-card">
-            <a
-              class="recipe-image"
-              href="recipes/tomato-toast.html"
-              aria-label="Read garden tomato toast recipe"
-            >
-              <img
-                src="img/recipes/tomato-toast.jpg"
-                alt="Rustic toast topped with fresh ingredients"
-                loading="lazy"
-              />
-              <span>VIEW RECIPE ↗</span>
+              <span class="grower-link">Read the tomato guide</span>
             </a>
-            <div class="card-meta">
-              THE EVERYDAY TABLE
-              <span>15 MIN</span>
-            </div>
-            <h3>
-              <a href="recipes/tomato-toast.html">Garden tomato & herb toast</a>
-            </h3>
-            <p>A very good reason to keep basil by the door.</p>
           </article>
-          <article class="recipe-card">
+          <!-- #endregion -->
+          <!-- #region Featured card 3 -->
+          <article>
             <a
-              class="recipe-image"
+              class="grower-card"
               href="recipes/herb-butter.html"
-              aria-label="Read lemon herb butter recipe"
+              aria-labelledby="featured-card-3-title"
             >
-              <img
-                src="img/recipes/herb-butter.jpg"
-                alt="Fresh ingredients and herbs on a kitchen worktop"
-                loading="lazy"
-              />
-              <span>VIEW RECIPE ↗</span>
+              <div class="grower-image">
+                <img
+                  src="img/library/assorted-fresh-herbs.jpg"
+                  alt="Fresh parsley, chives, rosemary, and dill arranged on a dark surface"
+                  loading="lazy"
+                />
+              </div>
+              <p class="eyebrow">BRING THE GARDEN INSIDE</p>
+              <h3 id="featured-card-3-title">
+                A handful of herbs, a little magic
+              </h3>
+              <p>Turn a small harvest into lemon and garden herb butter.</p>
+              <span class="grower-link">Make the recipe</span>
             </a>
-            <div class="card-meta">
-              LITTLE KITCHEN LUXURIES
-              <span>10 MIN</span>
-            </div>
-            <h3>
-              <a href="recipes/herb-butter.html">Lemon & garden herb butter</a>
-            </h3>
-            <p>Turn a handful of herbs into something special.</p>
           </article>
-          <article class="recipe-card">
-            <a
-              class="recipe-image"
-              href="recipes/green-salad.html"
-              aria-label="Read green salad recipe"
-            >
-              <img
-                src="img/recipes/green-salad.jpg"
-                alt="Colorful fresh vegetable salad in a bowl"
-                loading="lazy"
-              />
-              <span>VIEW RECIPE ↗</span>
-            </a>
-            <div class="card-meta">
-              GATHER & SHARE
-              <span>20 MIN</span>
-            </div>
-            <h3>
-              <a href="recipes/green-salad.html">The just-picked green salad</a>
-            </h3>
-            <p>A little crunch, a bright dressing, a fresh start.</p>
-          </article>
+          <!-- #endregion -->
         </div>
-      </section> -->
+      </section>
+      <!-- #endregion -->
 
-      <!-- <section class="section" id="shop">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">A LITTLE HELP FROM FRIENDS</p>
-            <h2>Tools, seeds, and a few favorite things.</h2>
-          </div>
-          <span class="section-note">SHOP ALAINA'S PICKS</span>
-        </div>
-        <div class="shop-grid">
-          <article class="shop-card">
-            <a
-              href="shop/herbs.html"
-              aria-label="Shop for herbs"
-            >
-              <img
-                src="img/shop/herbs.jpg"
-                alt="A collection of fresh herbs in pots"
-                loading="lazy"
-              />
-            </a>
-            <h3>Herbs</h3>
-            <p>Fresh, fragrant, and easy to grow.</p>
-          </article>
-
-          <article class="shop-card">
-            <a
-              href="shop/vegetables.html"
-              aria-label="Shop for vegetables"
-            >
-              <img
-                src="img/shop/vegetables.jpg"
-                alt="A collection of fresh vegetables in pots"
-                loading="lazy"
-              />
-            </a>
-            <h3>Vegetables</h3>
-            <p>From the first seed to the last bite.</p>
-          </article>
-
-          <article class="shop-card">
-            <a
-              href="shop/perennials.html"
-              aria-label="Shop for perennials"
-            >
-              <img
-                src="img/shop/perennials.jpg"
-                alt="A collection of perennial plants in pots"
-                loading="lazy"
-              />
-            </a>
-            <h3>Perennials</h3>
-            <p>Plants that come back year after year.</p>
-          </article>
-
-        </div> -->
-
-      <!-- About Alaina: a welcome message introducing Hofer. -->
+      <!-- #region Alaina welcome -->
       <section class="about-section" id="about">
         <div class="about-image">
           <img
@@ -493,91 +525,55 @@
             <em>along with you.</em>
           </h2>
           <p>
-            Hofer is born out of a love for the garden, the kitchen, and the simple pleasures of good, real food. I wanted to start a place where I could share my love for organic gardening, and home-made cooking with others who are looking for a reminder of the good things in life.
+            Hofer is born out of a love for the garden, the kitchen, and the
+            simple pleasures of good, real food.
           </p>
           <p>Come for a recipe. Stay for the next little project.</p>
           <span class="signature">Alaina</span>
-          <small>Introducing a new lifestyle concept · Sample welcome</small>
-        </div>
-      </section>
-
-
-      <!-- Project journal: links to the current garden project and upcoming plans. -->
-
-
-      <section class="section journal-section" id="journal">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">NOTES FROM Hofer</p>
-            <h2>A season in the making.</h2>
-          </div>
-          <span class="section-note">THE PROJECT JOURNAL</span>
-        </div>
-        <div class="journal-grid">
-          <article>
-            <span class="journal-type">CURRENT PROJECT</span>
-            <h3>
-              Our recipe book,
-              <br />
-              one page at a time.
-            </h3>
-            <p>
-              Curating our favorite recipes, all inspired by our garden. A few pages are ready to share, and more are on the way.
-            </p>
-            <a class="text-link" href="current-project.html">
-              Read our journal
-              <span>↗</span>
-            </a>
-          </article>
-          <article>
-            <span class="journal-type">ON THE HORIZON</span>
-            <h3>
-              Making room for
-              <br />
-              the next season.
-            </h3>
-            <p>
-              As winter fast approaches, we are in the planning stages for our next garden project. Stay tuned for a few new ideas, and follow along as we turn our space into something living and full.
-            </p>
-            <a class="text-link" href="upcoming-project.html">
-              See what's taking shape
-              <span>↗</span>
-            </a>
-          </article>
-        </div>
-      </section>
-      <!-- Watch and learn: an invitation to find gardening videos on YouTube. -->
-      <section class="watch-section" id="watch">
-        <div class="watch-symbol" aria-hidden="true">▷</div>
-        <div>
-          <p class="eyebrow">JOIN US WITH THE PLANTS</p>
-          <h2>Watch. Learn. Follow along.</h2>
-          <p>
-            Make room for garden tours, kitchen moments, and projects with
-            Alaina.
-          </p>
-        </div>
-        <div class="watch-action">
-          <a
-            class="button light"
-            href="https://www.youtube.com/results?search_query=h%C3%B6fer+Alaina+gardening"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Find Hofer on YouTube
-            <span>↗</span>
+          <a class="text-link" href="about/our-story.html">
+            Meet Alaina <span aria-hidden="true">↗</span>
           </a>
-          <!--NOTE: Official channel links coming soon-->
-          <small>YouTube search · Official channel links coming soon</small>
         </div>
       </section>
+      <!-- #endregion -->
+
+      <!-- #region Projects preview -->
+      <section class="section" aria-labelledby="projects-preview-title">
+        <a
+          class="project-preview-card"
+          href="projects/projects-landing.html"
+          aria-labelledby="projects-preview-title"
+        >
+          <div class="project-preview-image">
+            <img
+              src="img/library/tools-and-wheelbarrow.jpg"
+              alt="Garden tools and a wheelbarrow ready for the next project"
+              loading="lazy"
+            />
+          </div>
+          <div class="project-preview-copy">
+            <p class="eyebrow">THE PROJECT JOURNAL</p>
+            <h2 id="projects-preview-title">See what we're working on.</h2>
+            <p>
+              Follow our current projects and the ideas taking shape for next
+              season.
+            </p>
+            <span class="text-link"
+              >Explore our projects
+              <span aria-hidden="true">&#8599;</span></span
+            >
+          </div>
+        </a>
+      </section>
+      <!-- #endregion -->
     </main>
 
-    <!-- Site footer: the Hofer name, tagline, and concept-preview notice. -->
+    <!-- #region Site footer -->
     <footer>
-      <a class="footer-logo" href="#">Hofer.com</a>
+      <a class="footer-logo" href="index.html">Puurehof</a>
       <p>A homegrown life, one season at a time.</p>
-
+      <p class="footer-copyright"><small>&copy; 2026 Puurehof LLC</small></p>
     </footer>
+    <!-- #endregion -->
   </body>
 </html>

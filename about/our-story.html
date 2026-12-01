@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+  <!-- #region Page metadata and assets -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Meet Alaina and discover the garden, kitchen, and simple pleasures behind Hofer."
+    />
+    <title>Our story | Puurehof</title>
+    <link
+      rel="icon"
+      href="../img/site/tab-logo/favicon.svg"
+      type="image/svg+xml"
+    />
+    <link rel="stylesheet" href="../css/Hofer.css" />
+    <script src="../js/Hofer.js" defer></script>
+  </head>
+  <!-- #endregion -->
+  <body>
+    <!-- #region Seasonal announcement -->
+    <div class="announcement">A SEASON FOR GROWING</div>
+    <!-- #endregion -->
+    <!-- #region Site header -->
+    <header class="header">
+      <div class="header-main">
+        <a class="wordmark" href="../index.html" aria-label="Hofer home">
+          <h1>Hofer</h1>
+          <small>Seed to Table</small>
+        </a>
+        <div class="site-search">
+          <input
+            id="site-search"
+            aria-label="Search Hofer"
+            type="search"
+            placeholder="Search gardening guides, recipes, and more"
+            aria-controls="search-results"
+            autocomplete="off"
+          />
+          <div
+            id="search-results"
+            class="search-results"
+            hidden
+            aria-live="polite"
+          ></div>
+        </div>
+        <a class="header-link" href="../about/our-story.html">
+          Meet Alaina
+          <span>↗</span>
+        </a>
+        <button
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="navigation"
+        >
+          Menu
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+
+      <!-- Main navigation: three dropdowns, followed by direct links. -->
+
+      <!-- #region Main navigation -->
+      <nav id="navigation" aria-label="Main navigation">
+        <!-- Dropdown: Gardening Help -->
+        <!-- #region Gardening Help dropdown -->
+        <div class="nav-dropdown">
+          <div class="nav-dropdown-heading">
+            <a class="nav-dropdown-link" href="../plant-care/farm-landing.html"
+              >Gardening Help</a
+            >
+            <button
+              class="nav-dropdown-toggle"
+              type="button"
+              aria-label="Toggle Gardening Help menu"
+              aria-expanded="false"
+              aria-controls="nav-gardening-submenu"
+            >
+              <span aria-hidden="true">&#8964;</span>
+            </button>
+          </div>
+          <div id="nav-gardening-submenu" class="nav-submenu mega-menu" hidden>
+            <div class="menu-column">
+              <p>Search by Plant</p>
+              <a href="../plant-care/tomatoes.html">Tomatoes</a>
+              <a href="../plant-care/basil.html">Basil & herbs</a>
+            </div>
+
+            <div class="menu-column">
+              <p>Find your beginning</p>
+              <a href="../plant-care/kitchen-garden.html">
+                Start a kitchen garden
+              </a>
+              <a href="../plant-care/basil.html">Grow in a pot</a>
+              <a href="../plant-care/farm-landing.html">All growing guides</a>
+            </div>
+
+            <div class="menu-column">
+              <p>From garden to table</p>
+              <a href="../recipes/tomato-toast.html"
+                >Put your tomatoes to work</a
+              >
+              <a href="../recipes/herb-butter.html">
+                Make the most of fresh herbs
+              </a>
+            </div>
+          </div>
+        </div>
+        <!-- #endregion -->
+
+        <!-- Dropdown: Recipes -->
+        <!-- #region Recipes dropdown -->
+        <div class="nav-dropdown">
+          <div class="nav-dropdown-heading">
+            <a class="nav-dropdown-link" href="../recipes/table-landing.html"
+              >Recipes</a
+            >
+            <button
+              class="nav-dropdown-toggle"
+              type="button"
+              aria-label="Toggle Recipes menu"
+              aria-expanded="false"
+              aria-controls="nav-recipes-submenu"
+            >
+              <span aria-hidden="true">&#8964;</span>
+            </button>
+          </div>
+          <div id="nav-recipes-submenu" class="nav-submenu mega-menu" hidden>
+            <div class="menu-column">
+              <p>Fresh from the garden</p>
+              <a href="../recipes/tomato-toast.html"
+                >Garden tomato & herb toast</a
+              >
+              <a href="../recipes/green-salad.html">Just-picked green salad</a>
+            </div>
+
+            <div class="menu-column">
+              <p>Simple things to make</p>
+              <a href="../recipes/herb-butter.html"
+                >Lemon & garden herb butter</a
+              >
+              <a href="../recipes/table-landing.html">All recipes</a>
+            </div>
+
+            <div class="menu-column">
+              <p>Grow your ingredients</p>
+              <a href="../plant-care/tomatoes.html"
+                >Get started with tomatoes</a
+              >
+              <a href="../plant-care/basil.html">Care for your basil</a>
+            </div>
+          </div>
+        </div>
+        <!-- #endregion -->
+
+        <!-- Dropdown: Shop -->
+        <!-- #region Shop dropdown -->
+        <div class="nav-dropdown">
+          <div class="nav-dropdown-heading">
+            <a class="nav-dropdown-link" href="../shop/shopping.html">Shop</a>
+            <button
+              class="nav-dropdown-toggle"
+              type="button"
+              aria-label="Toggle Shop menu"
+              aria-expanded="false"
+              aria-controls="nav-shop-submenu"
+            >
+              <span aria-hidden="true">&#8964;</span>
+            </button>
+          </div>
+          <div id="nav-shop-submenu" class="nav-submenu mega-menu" hidden>
+            <div class="menu-column">
+              <p>Seeds</p>
+              <a href="../shop/herbs.html">Herbs</a>
+              <a href="../shop/vegetables.html">Vegetables</a>
+              <a href="../shop/perennials.html">Perennials</a>
+            </div>
+
+            <div class="menu-column">
+              <p>Items We Love</p>
+              <a href="../essentials/gardening-essentials.html"
+                >Gardening Essentials</a
+              >
+
+              <a href="../essentials/kitchen-essentials.html"
+                >Kitchen Essentials</a
+              >
+            </div>
+
+            <div class="menu-column">
+              <p>More inspiration</p>
+              <a href="../watch/watch-and-grow.html">Watch & grow</a>
+              <a href="../shop/favorites.html">Alaina's favorites</a>
+            </div>
+          </div>
+        </div>
+        <!-- #endregion -->
+
+        <!-- Direct navigation links -->
+        <a href="../projects/projects-landing.html">Projects</a>
+        <a href="../about/our-story.html">Our story</a>
+      </nav>
+      <!-- #endregion -->
+    </header>
+    <!-- #endregion -->
+    <!-- #region Page content -->
+    <main id="main-content">
+      <!-- #region Alaina welcome -->
+      <section
+        class="about-section"
+        id="about"
+        aria-labelledby="our-story-title"
+      >
+        <div class="about-image">
+          <img
+            src="../img/site/alaina-profile.jpg"
+            alt="Alaina holding two yellow squash in the garden"
+            loading="lazy"
+          />
+          <span>A NOTE FROM ALAINA</span>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">WELCOME TO MY LITTLE CORNER</p>
+          <h2 id="our-story-title">
+            A home that grows
+            <br />
+            <em>along with you.</em>
+          </h2>
+          <p>
+            Hofer is born out of a love for the garden, the kitchen, and the
+            simple pleasures of good, real food. I wanted to start a place where
+            I could share my love for organic gardening, and homemade cooking
+            with others who are looking for a reminder of the good things in
+            life.
+          </p>
+          <p>Come for a recipe. Stay for the next little project.</p>
+          <span class="signature">Alaina</span>
+        </div>
+      </section>
+      <!-- #endregion -->
+    </main>
+    <!-- #endregion -->
+    <!-- #region Site footer -->
+    <footer>
+      <a class="footer-logo" href="../index.html">Puurehof</a>
+      <p>A homegrown life, one season at a time.</p>
+      <p class="footer-copyright"><small>&copy; 2026 Puurehof LLC</small></p>
+    </footer>
+    <!-- #endregion -->
+  </body>
+</html>
