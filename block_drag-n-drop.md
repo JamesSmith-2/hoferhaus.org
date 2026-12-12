@@ -1,4 +1,4 @@
-# Hofer reusable block library
+# Hofer Haus reusable block library
 
 Copy one block at a time into an HTML page. This is a reference library, not a page builder: moving blocks means cutting and pasting HTML in VS Code. These examples reflect the current site as of November 30, 2026.
 
@@ -127,14 +127,14 @@ Current logo, search, mobile menu, dropdowns, and dedicated-page navigation.
 ```html
 <header class="header">
   <div class="header-main">
-    <a class="wordmark" href="index.html" aria-label="Hofer home">
-      <h1>Hofer</h1>
+    <a class="wordmark" href="index.html" aria-label="Hofer Haus home">
+      <h1>Hofer Haus</h1>
       <small>Seed to Table</small>
     </a>
     <div class="site-search">
       <input
         id="site-search"
-        aria-label="Search Hofer"
+        aria-label="Search Hofer Haus"
         type="search"
         placeholder="Search gardening guides, recipes, and more"
         aria-controls="search-results"
@@ -294,7 +294,7 @@ Homepage hero. Copy the entire section, including its image wrappers and control
 ```html
 <section
   class="hofer-hero"
-  aria-label="Featured on Hofer"
+  aria-label="Featured on Hofer Haus"
   aria-roledescription="carousel"
   data-hero-carousel
 >
@@ -637,7 +637,7 @@ Homepage preview with a plain Meet Alaina link to the full story.
       <em>along with you.</em>
     </h2>
     <p>
-      Hofer is born out of a love for the garden, the kitchen, and the simple
+      Hofer Haus is born out of a love for the garden, the kitchen, and the simple
       pleasures of good, real food.
     </p>
     <p>Come for a recipe. Stay for the next little project.</p>
@@ -968,7 +968,7 @@ Use on the Our Story page rather than duplicating this full copy on the homepage
       <em>along with you.</em>
     </h2>
     <p>
-      Hofer is born out of a love for the garden, the kitchen, and the simple
+      Hofer Haus is born out of a love for the garden, the kitchen, and the simple
       pleasures of good, real food. I wanted to start a place where I could
       share my love for organic gardening, and home-made cooking with others who
       are looking for a reminder of the good things in life.
@@ -990,7 +990,7 @@ Current and upcoming project details belong on the Projects landing page. Check 
 <section class="journal-section" id="journal">
   <div class="section-heading">
     <div>
-      <p class="eyebrow">NOTES FROM Hofer</p>
+      <p class="eyebrow">NOTES FROM Hofer Haus</p>
       <h2>A season in the making.</h2>
     </div>
     <span class="section-note">THE PROJECT JOURNAL</span>
@@ -1070,7 +1070,7 @@ Complete main layout from the green-salad article. Replace the recipe content wh
     <header class="article-heading">
       <p class="eyebrow">SAMPLE RECIPE · 20 MINUTES · SERVES 4</p>
       <h1>The just-picked green salad</h1>
-      <p class="article-byline">Puurehof · Concept preview</p>
+      <p class="article-byline">Hofer Haus · Concept preview</p>
     </header>
     <!-- Article body: the main text, instructions, and lists. -->
     <div class="article-body">
@@ -1121,7 +1121,7 @@ Complete main layout from the green-salad article. Replace the recipe content wh
     </div>
   </article>
   <!-- Keep exploring: links to related growing guides and stories. -->
-  <aside class="related-stories" aria-label="More from Puurehof">
+  <aside class="related-stories" aria-label="More from Hofer Haus">
     <p class="eyebrow">KEEP EXPLORING</p>
     <h2>A little more inspiration.</h2>
     <div>
@@ -1150,9 +1150,9 @@ Current minimal footer. Keep the copyright owner wording consistent across pages
 
 ```html
 <footer>
-  <a class="footer-logo" href="index.html">Puurehof</a>
+  <a class="footer-logo" href="index.html">Hofer Haus</a>
   <p>A homegrown life, one season at a time.</p>
-  <p class="footer-copyright"><small>&copy; 2026 Puurehof LLC</small></p>
+  <p class="footer-copyright"><small>&copy; 2026 Hofer Haus</small></p>
 </footer>
 ```
 
