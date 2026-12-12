@@ -1,6 +1,6 @@
 # Photo library
 
-32 additional photos for Puurehof. Open [the contact sheet](contact-sheet.jpg) to compare them at a glance.
+32 additional photos for Hofer Haus. Open [the contact sheet](contact-sheet.jpg) to compare them at a glance.
 
 The JPGs are sized to a maximum width of 1600 pixels; Unsplash downloads use quality 82 and Pexels downloads use automatic compression. They retain their original proportions; use the existing image containers to crop them for the page. Update the image's `alt` text to match its use.
 
